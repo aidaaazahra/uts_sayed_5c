@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "name": "Swedish Meatballs",
+        "price": "Rp 60.000",
+        "image": "images/swedishmeatballs.png"
+    },
+    {
+        "id": 2,
+        "name": "Ayam Rica-Rica",
+        "price": "Rp 50.000",
+        "image": "images/ayamrica.png"
+    },
+    {
+        "id": 3,
+        "name": "Fish & Chips",
+        "price": "Rp 75.000",
+        "image": "images/fish&chips.png"
+    },
+    {
+        "id": 4,
+        "name": "Salmon & Cod Balls",
+        "price": "Rp 55.000",
+        "image": "images/salmon&codballs.png"
+    },
+    {
+        "id": 5,
+        "name": "Sup Bola Udang",
+        "price": "Rp 18.000",
+        "image": "images/supbolaudang.png"
+    },
+    {
+        "id": 6,
+        "name": "Fish Finger",
+        "price": "Rp 12.000",
+        "image": "images/fishfinger.png"
+    },
+    {
+        "id": 7,
+        "name": "Plant-based Pastrami Salad",
+        "price": "Rp 30.000",
+        "image": "images/pastrami-salad.png"
+    },
+    {
+        "id": 8,
+        "name": "Smoked Salmon Platter",
+        "price": "Rp 50.000",
+        "image": "images/smoked.png"
+    },
+    {
+        "id": 9,
+        "name": "Mixed berry cheesecake",
+        "price": "Rp 30.000",
+        "image": "images/mixed.png"
+    },
+    {
+        "id": 10,
+        "name": "Coklat mousse",
+        "price": "Rp 30.000",
+        "image": "images/mousse.png"
+    },
+    {
+        "id": 11,
+        "name": "Swedish Roll Cake",
+        "price": "Rp 20.000",
+        "image": "images/roll.png"
+    },
+    {
+        "id": 12,
+        "name": "Summer Osmanthus Tea",
+        "price": "Rp 20.000",
+        "image": "images/summer-drink.png"
+    },
+    {
+        "id": 13,
+        "name": "Mix Berry Tea",
+        "price": "Rp 20.000",
+        "image": "images/mix-berry-drink.png"
+    },
+    {
+        "id": 14,
+        "name": "Mint choco",
+        "price": "Rp 25.000",
+        "image": "images/mint.png"
+    },
+    {
+        "id": 15,
+        "name": "Green tea latte",
+        "price": "Rp 20.000",
+        "image": "images/green-tea-latte.png"
+    },
+    {
+        "id": 16,
+        "name": "Hot chocolate",
+        "price": "Rp 25.000",
+        "image": "images/hot-chocolate.png"
+    }
+]
